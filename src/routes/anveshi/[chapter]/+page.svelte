@@ -222,7 +222,7 @@
 	<section class="wrapper-std growingline">
 		<Title text="Temples" anveshi={true} />
 		{#if temples && temples.length > 0}
-			<Swipes slidesPerView={templeStatus} spaceBetween={16} pagination={false} breakpoints={{ 0: { slidesPerView: 1, spaceBetween: 8 }, 1024: { slidesPerView: 2, templeStatus, spaceBetween: 16 } }}>
+			<Swipes slidesPerView={templeStatus} spaceBetween={16} pagination={false} navigation={true} breakpoints={{ 0: { slidesPerView: 1, spaceBetween: 8 }, 1024: { slidesPerView: 2, templeStatus, spaceBetween: 16 } }}>
 				{#each temples as item}
 					<swiper-slide>
 						{#if data.templetext}

@@ -9,6 +9,7 @@
 		slidesPerView?: number;
 		spaceBetween?: number;
 		pagination?: boolean | SwiperOptionObject;
+		navigation?: boolean;
 		autoplay?: boolean;
 		speed?: number;
 		marquee?: boolean;
@@ -20,6 +21,7 @@
 		slidesPerView = 4,
 		spaceBetween = 8,
 		pagination = true,
+		navigation = false,
 		autoplay = false,
 		speed = 300,
 		marquee = false,
@@ -44,6 +46,7 @@
 			slidesPerView,
 			spaceBetween,
 			pagination,
+			navigation,
 			autoplay: marquee
 				? {
 						delay: 1,
