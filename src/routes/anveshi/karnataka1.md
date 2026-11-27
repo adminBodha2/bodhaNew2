@@ -1,7 +1,7 @@
 ---
 title: Karnataka 1, 2022 Chapter | Bodha Anveshi Sacred Geography Tour
 description: "14 magnificent temples in 3 cultural regions over 4 days — Hoysala architecture, Sringeri Matha, and the coastal Kanara temples of Karnataka."
-image: https://www.bodharesearch.in/images/anveshi/karnatakahero.webp
+image: https://www.bodharesearch.in/images/anveshi/past/karnataka-batch-1.webp
 id: 7
 isOpen: false
 dates: 15 - 19 Sep 2022
