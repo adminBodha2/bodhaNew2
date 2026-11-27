@@ -136,7 +136,7 @@ export async function anveshiPast(){
 	.from('db-anveshichapters')
 	.select()
 	.eq('status','previous')
-	.order('id')
+	.order('sortorder')
 	if (error) throw new Error(error.message)
 	return data
 }
