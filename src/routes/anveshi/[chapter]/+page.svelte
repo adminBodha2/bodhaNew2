@@ -87,7 +87,7 @@
 		{/if}
 	</Crumb>
 	{:else}
-		<Crumb showT={true} title="{data.slug} Chapter" showD={true} desc={data.description} showRow={data.isOpen}>
+		<Crumb showT={true} title="{data.chaptertitle ?? data.slug + ' Chapter'}" showD={true} desc={data.description} showRow={data.isOpen}>
 		{#if data.isOpen}
 			<a class="anveshi-pill" href={data.registerLink} target="_blank" rel="noreferrer">REGISTER NOW!</a>
 		{/if}

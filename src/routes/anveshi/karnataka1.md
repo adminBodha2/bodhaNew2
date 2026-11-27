@@ -5,7 +5,7 @@ image: https://www.bodharesearch.in/images/anveshi/karnatakahero.webp
 id: 7
 isOpen: false
 dates: 15 - 19 Sep 2022
-price: ''
+price: 'TBD'
 duration: 4N 4D
 temples: 14
 slug: karnataka1
@@ -13,6 +13,7 @@ registerLink: ''
 brochureLink: ''
 quote: ''
 templetext: false
+chaptertitle: 'Karnataka Chapter'
 ---
 
 Karnataka is a complete state in many ways — oceans, mountains, rivers and lakes; plantations, paddy fields and rainforests; and every representative style of Hindu temple architecture. The Karnataka Chapter of Bodha Anveshi offered a glimpse of all of this in a brief but intense tour.

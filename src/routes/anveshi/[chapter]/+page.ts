@@ -16,7 +16,8 @@ export async function load({ params }: { params: { chapter: string } }) {
 		registerLink,
 		brochureLink,
 		quote,
-		templetext
+		templetext,
+		chaptertitle
 	} = post.metadata;
 	const content = post.default;
 
@@ -42,6 +43,7 @@ export async function load({ params }: { params: { chapter: string } }) {
 		quote,
 		itins,
 		templesList: templeList,
-		templetext
+		templetext,
+		chaptertitle
 	};
 }
