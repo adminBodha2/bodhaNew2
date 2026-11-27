@@ -12,7 +12,7 @@ slug: karnataka1
 registerLink: ''
 brochureLink: ''
 quote: ''
-templetext: false
+templetext: true
 chaptertitle: 'Karnataka Chapter'
 ---
 
