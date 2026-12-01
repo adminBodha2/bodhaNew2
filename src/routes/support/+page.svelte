@@ -29,7 +29,7 @@
 			points: ['Identifying civilizational problems worth solving', 'Bringing thinkers into structured dialogue', 'Producing ideas that move discourse forward']
 		},
 		{
-			title: 'Bodha Academy',
+			title: 'IKS',
 			points: ['Training scholars in Indic anthropology and sociology', 'Building intellectual depth that compounds over decades']
 		}
 	];
@@ -119,6 +119,31 @@
 				</div>
 			</div>
 			<p class="txt-sm grey2">Donations are eligible for deduction under Section 80G of the Income Tax Act, 1961. · Svayambodha Centre for Culture Studies Foundation · Registered under Section 12A.</p>
+		</div>
+	</section>
+	<section class="wrapper-std growingline">
+		<div class="box gap32">
+			<Title text="Annual Report" />
+			<a
+				href="https://drive.google.com/file/d/1s77J-seD9fZMaNF20Zzwjkn_zUt8QMgd/view"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="report-card"
+			>
+				<div class="report-cover">
+					<img
+						src="https://sddlbohniijgegvypkfk.supabase.co/storage/v1/object/public/bodhasite/supportus/annual-report-cover.webp"
+						alt="Bodha Annual Report 2026 cover"
+						loading="lazy"
+					/>
+				</div>
+				<div class="report-meta box gap12">
+					<p class="txt-sm tt-u w500 theme">Annual Report</p>
+					<p class="txt-2xl lg:txt-3xl w600 lh12">December 2025 – November 2026</p>
+					<p class="txt-lg lh14 grey2">Field Research · Anveshi Yatras · Talks &amp; Keynotes · Online Courses · Academic Engagements</p>
+					<span class="report-cta">Read Report →</span>
+				</div>
+			</a>
 		</div>
 	</section>
 	<section class="wrapper-std growingline alternate">
@@ -232,6 +257,47 @@
 {/if}
 
 <style lang="sass">
+
+.report-card
+	display: grid
+	grid-template-columns: 1fr
+	align-items: center
+	width: 100%
+	border: 1px solid var(--b-main, #e2e2e2)
+	border-radius: 8px
+	overflow: hidden
+	text-decoration: none
+	color: inherit
+	transition: box-shadow 0.2s ease
+	@media (min-width: 768px)
+		grid-template-columns: 260px 1fr
+
+	&:hover
+		box-shadow: 0 4px 24px rgba(0,0,0,0.1)
+
+.report-cover
+	overflow: hidden
+	background: #f5f5f5
+	align-self: stretch
+
+	img
+		width: 100%
+		height: 100%
+		object-fit: cover
+		object-position: top
+		display: block
+
+.report-meta
+	padding: 1.5rem
+	@media (min-width: 1025px)
+		padding: 2rem
+
+.report-cta
+	display: inline-block
+	font-size: 0.9rem
+	font-weight: 500
+	color: var(--theme, #b97c3f)
+	margin-top: 0.5rem
 
 .support-list
 	margin: 0
