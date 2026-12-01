@@ -213,6 +213,35 @@
 		</section>
 	{/if}
 
+	<!----past chapters--──────────────────────--->
+	{#if pastproj && pastproj.length > 0}
+		<section class="wrapper-std growingline" id="past-chapters">
+			<Title text="past chapters" anveshi={true} />
+			<Slider targetSelector=".past-grid-items">
+			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap16">
+				{#each pastproj as item, i}
+						{#if item.pageactive === true}
+							<div class="box past-grid-items blank whitestone">
+								<Lightbox><img class="fitted herocard" src={item.gallery} alt={item.chapter} /></Lightbox>
+								<a class="box p16 rgap8" href="/anveshi{item.link}">
+									<p class="txt-xl w500">{item.chapter}</p>
+									<span class="hollow-link anveshi-o">Explore <span class="button-text">→</span></span>
+								</a>
+							</div>
+						{:else}
+							<div class="box past-grid-items blank whitestone">
+								<Lightbox><img class="fitted herocard" src={item.gallery} alt={item.chapter} /></Lightbox>
+								<div class="box p16">
+									<p class="txt-lg w500">{item.chapter}</p>
+								</div>
+							</div>
+						{/if}
+				{/each}
+			</div>
+			</Slider>
+		</section>
+	{/if}
+
 	<!----future chapters--──────────────────────--->
 	<section class="wrapper-std growingline alternate" id="future-chapters">
 		<Title text="future chapters" anveshi={true} />
@@ -313,35 +342,6 @@
 		</div>
 		</Blur>
 	</section>
-
-	<!----past chapters--──────────────────────--->
-	{#if pastproj && pastproj.length > 0}
-		<section class="wrapper-std growingline" id="past-chapters">
-			<Title text="past chapters" anveshi={true} />
-			<Slider targetSelector=".past-grid-items">
-			<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap16">
-				{#each pastproj as item, i}
-						{#if item.pageactive === true}
-							<div class="box past-grid-items blank whitestone">
-								<Lightbox><img class="fitted herocard" src={item.gallery} alt={item.chapter} /></Lightbox>
-								<a class="box p16 rgap8" href="/anveshi{item.link}">
-									<p class="txt-xl w500">{item.chapter}</p>
-									<span class="hollow-link anveshi-o">Explore <span class="button-text">→</span></span>
-								</a>
-							</div>
-						{:else}
-							<div class="box past-grid-items blank whitestone">
-								<Lightbox><img class="fitted herocard" src={item.gallery} alt={item.chapter} /></Lightbox>
-								<div class="box p16">
-									<p class="txt-lg w500">{item.chapter}</p>
-								</div>
-							</div>
-						{/if}
-				{/each}
-			</div>
-			</Slider>
-		</section>
-	{/if}
 
 	<!----faq section--──────────────────────--->
 	<section class="wrapper-std growingline" id="faqs">

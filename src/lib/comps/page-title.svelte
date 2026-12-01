@@ -37,7 +37,7 @@
 <style lang="sass">
 
 .title-wrap
-	overflow-x: hidden
+	overflow-x: visible
 
 .animatenow.bob
 	@media (min-width: 1201px)
