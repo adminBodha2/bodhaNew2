@@ -110,15 +110,15 @@
 		</Slider>
 	</section>
 	<section class="wrapper-std growingline alternate">
-		<Title text="Academy Scholars" />
-		<div class="box width80">
+		<Title text="IKS Scholars" />
+		<div class="scholars-grid">
 			{#each posts as item}
-				<Blur>				<div class="person-card row mcol rgap16">
-					<img class="fitted" src={item.photo} alt={item.name} />
-					<div class="rgap16 box std-pad">
-						<p class="txt-2xl w500">{item.name}</p>
-						<p class="txt-lg lh14 grey2">{item.description}</p>
+				<Blur><div class="person-card rgap16 box b-main std-pad">
+					<div class="scholar-photo">
+						<img src={item.photo} alt={item.name} />
 					</div>
+					<p class="txt-xl w600">{item.name}</p>
+					<p class="txt-lg lh14 grey2">{item.description}</p>
 				</div></Blur>
 			{/each}
 		</div>
@@ -127,7 +127,21 @@
 
 <style lang="sass">
 
-.person-card
-	border: var(--border-main)
+.scholars-grid
+	display: grid
+	grid-template-columns: repeat(2, 1fr)
+	gap: 24px
+	@media (max-width: 768px)
+		grid-template-columns: 1fr
+
+.scholar-photo
+	img
+		width: 80px
+		height: 80px
+		border-radius: 50%
+		object-fit: cover
+		object-position: center top
+		border: 1px solid rgba(0,0,0,0.07)
+		display: block
 
 </style>

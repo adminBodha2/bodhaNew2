@@ -228,7 +228,7 @@
 						{#if data.templetext}
 							<div class="box p8 b-main">
 								<div class="up">
-									<img class="fitted landscape" src={item.image} alt={item.temple} />
+									<img class="temple-card-img" src={item.image} alt={item.temple} />
 								</div>
 								<div class="box rgap16 p8 md:p24 lg:p32">
 									<p class="txt-2xl w600">{item.temple}</p>
@@ -270,6 +270,13 @@
 	--tab-color: var(--color-grey-2)
 	--tab-active-color: var(--color-anveshi)
 	--tab-hover-color: var(--color-anveshi)	
+
+img.temple-card-img
+	width: 100%
+	aspect-ratio: 4/3
+	object-fit: cover
+	object-position: center top
+	display: block
 
 .singular
 	img.temple-image
