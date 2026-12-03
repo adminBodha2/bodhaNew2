@@ -225,6 +225,15 @@ export const teamMembers = [
 			]
 		},
 		{
+			name: 'Ankit Mishra',
+			role: 'Manager, Operations',
+			image: '/images/team/AM.webp',
+			bio: 'Ankit transitioned from engineering to the development sector after his interests in public policy. He has worked as a political consultant to several political parties and renowned leaders. He aims to integrate Indian Knowledge Systems in development sector and politics to rekindle the dharma and civilizational flame.',
+			links: [
+				{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/ankit-mishra-64b15b123/' }
+			]
+		},
+		{
 			name: 'Padmavathy Manavazhahan',
 			role: 'Manager, Content',
 			image: '/images/team/PM.webp',
@@ -233,15 +242,6 @@ export const teamMembers = [
 			links: [
 				{ label: 'Twitter', href: 'https://x.com/padmavadati' },
 				{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/padmavathy-mana-739018209/' }
-			]
-		},
-		{
-			name: 'Ankit Mishra',
-			role: 'Manager, Operations',
-			image: '/images/team/AM.webp',
-			bio: 'Ankit transitioned from engineering to the development sector after his interests in public policy. He has worked as a political consultant to several political parties and renowned leaders. He aims to integrate Indian Knowledge Systems in development sector and politics to rekindle the dharma and civilizational flame.',
-			links: [
-				{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/ankit-mishra-64b15b123/' }
 			]
 		},
 	];
@@ -273,12 +273,14 @@ export const academyScholars = [
 	{
 		name: 'Arjun Singh Thakur',
 		photo: '/images/scholars/arjun-thakur.webp',
-		description: 'Arjun Singh Thakur is a scholar specializing in Sanskrit Sahitya and Indian Knowledge Systems (IKS). He has studied Sanskrit Literature from Central Sanskrit University and earned Acharya (M.A.) degree. He has qualified UGC-NET in Sanskrit Traditional Subjects and Indian Knowledge Systems (IKS). He has worked at Centre for Indic Studies at Indus University, Ahmedabad where he was recognized for his expertise in researching, promoting and disseminating Indian Knowledge Systems (IKS) including ancient wisdom in philosophy, history, and multidisciplinary Indic traditions. Known for his ability to bridge traditional knowledge with contemporary contexts, he possesses proficiency in Hindi, English, and Sanskrit. He has interests in studying Hindu Darshanas, Dharmashastras and Indic Arts and Aesthetics traditions.'
+		description: 'Arjun Singh Thakur is a scholar specializing in Sanskrit Sahitya and Indian Knowledge Systems (IKS). He has studied Sanskrit Literature from Central Sanskrit University and earned Acharya (M.A.) degree. He has qualified UGC-NET in Sanskrit Traditional Subjects and Indian Knowledge Systems (IKS). He has worked at Centre for Indic Studies at Indus University, Ahmedabad where he was recognized for his expertise in researching, promoting and disseminating Indian Knowledge Systems (IKS) including ancient wisdom in philosophy, history, and multidisciplinary Indic traditions. Known for his ability to bridge traditional knowledge with contemporary contexts, he possesses proficiency in Hindi, English, and Sanskrit. He has interests in studying Hindu Darshanas, Dharmashastras and Indic Arts and Aesthetics traditions.',
+		shortBio: 'A scholar of Sanskrit Sahitya and Indian Knowledge Systems, with an Acharya degree from Central Sanskrit University and UGC-NET qualification. His interests span Hindu Darshanas, Dharmashastras, and Indic Arts and Aesthetics.'
 	},
 	{
 		name: 'Anshuman Panda',
 		photo: '/images/scholars/anshuman-panda.webp',
-		description: 'Anshuman Panda is a research scholar in Indian Knowledge Systems (IKS) and the co-author of two undergraduate textbooks, IKS: A Primer and IKS: A Text. His academic interests span Sanskrit literature, urban governance, city planning, and the craft of effective writing. Outside of his research, he enjoys playing badminton, riding, and actively contributing to various voluntary initiatives.'
+		description: 'Anshuman Panda is a research scholar in Indian Knowledge Systems (IKS) and the co-author of two undergraduate textbooks, IKS: A Primer and IKS: A Text. His academic interests span Sanskrit literature, urban governance, city planning, and the craft of effective writing. Outside of his research, he enjoys playing badminton, riding, and actively contributing to various voluntary initiatives.',
+		shortBio: 'A research scholar in IKS and co-author of two undergraduate textbooks — IKS: A Primer and IKS: A Text. His interests span Sanskrit literature, urban governance, and city planning.'
 	}
 ]
 

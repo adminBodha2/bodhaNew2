@@ -4,6 +4,7 @@
 	import Head from '$lib/comps/headcomponent.svelte';
 	import Crumb from '$lib/comps/breadcrumb.svelte';
 	import { absoluteImage, absoluteUrl, stringifyJsonLd, webPageJsonLd } from '$lib/utils/seo';
+	import Title from '$lib/comps/page-title.svelte';
 
 	const title = 'Bodha Team | Hindu Research, IKS, Culture, and Policy Scholars';
 	const metaDescription = 'Meet the founders, researchers, writers, and collaborators behind Bodha Research and its work on Hindu culture, IKS, policy, and civilization.';
@@ -41,16 +42,16 @@
 		<Crumb showT={true} title="Team" showD={true} desc="The founders and researchers behind Bodha — working to establish an Indic lens of inquiry into history, culture, and civilization." />
 		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap16">
 			{#each teamMembers as member}
-				<div class="rgap16 box b-main std-pad">
-					<div class="member-image">
+				<div class="person-card box b-main">
+					<div class="card-photo">
 						<img src={member.image} alt={member.name} />
 					</div>
-					<div class="member-info">
-						<div class="member-head">
+					<div class="card-body rgap8">
+						<div>
 							<p class="txt-xl w600">{member.name}</p>
-							<p class="txt-sm tt-u w500">{member.role}</p>
+							<p class="txt-sm tt-u w500 grey3">{member.role}</p>
 						</div>
-						<p class="grey2 lh14">{member.bio}</p>
+						<p class="grey2 lh14 txt-sm">{member.bio}</p>
 						{#if member.links.length > 0}
 							<div class="member-links">
 								{#each member.links as link, i}
@@ -65,39 +66,31 @@
 		</div>
 	</section>
 	<section class="wrapper-std growingline">
-		<p class="txt-2xl w600 ls001m">Eknetra Productions</p>
-		<p class="grey2 lh14" style="margin-top: 4px; margin-bottom: 24px;">Creative media team</p>
+		<Title text="Creative Media Team — Eknetra Productions" />
 		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap16">
 			{#each eknetraTeam as member}
-				<div class="rgap16 box b-main std-pad">
-					<div class="member-image">
+				<div class="person-card box b-main">
+					<div class="card-photo">
 						<img src={member.photo} alt={member.name} />
 					</div>
-					<div class="member-info">
-						<div class="member-head">
-							<p class="txt-xl w600">{member.name}</p>
-							<p class="txt-sm tt-u w500">{member.role}</p>
-						</div>
+					<div class="card-body rgap8">
+						<p class="txt-xl w600">{member.name}</p>
 					</div>
 				</div>
 			{/each}
 		</div>
 	</section>
 	<section class="wrapper-std growingline">
-		<p class="txt-2xl w600 ls001m">IKS Scholars</p>
-		<p class="grey2 lh14" style="margin-top: 4px; margin-bottom: 24px;">Indian Knowledge Systems researchers at Bodha</p>
+		<Title text="IKS Scholars" />
 		<div class="scholars-grid">
 			{#each academyScholars as scholar}
-				<div class="rgap16 box b-main std-pad">
-					<div class="member-image">
+				<div class="person-card box b-main">
+					<div class="card-photo">
 						<img src={scholar.photo} alt={scholar.name} />
 					</div>
-					<div class="member-info">
-						<div class="member-head">
-							<p class="txt-xl w600">{scholar.name}</p>
-							<p class="txt-sm tt-u w500">IKS Scholar</p>
-						</div>
-						<p class="grey2 lh14">{scholar.description}</p>
+					<div class="card-body rgap8">
+						<p class="txt-xl w600">{scholar.name}</p>
+						<p class="grey2 lh14 txt-sm">{scholar.shortBio ?? scholar.description}</p>
 					</div>
 				</div>
 			{/each}
@@ -107,32 +100,33 @@
 
 <style lang="sass">
 
-.member-image
+.person-card
+	overflow: hidden
+
+.card-photo
 	img
-		width: 80px
-		height: 80px
+		width: 120px
+		height: 120px
 		border-radius: 50%
 		object-fit: cover
 		object-position: center top
 		border: 1px solid rgba(0,0,0,0.07)
 		display: block
 
-.member-info
-	display: flex
-	flex-direction: column
-	gap: 0.5rem
+.card-photo
+	padding: 20px 20px 0
 
-.member-head
+.card-body
+	padding: 12px 20px 20px
 	display: flex
 	flex-direction: column
-	gap: 3px
 
 .member-links
 	display: flex
 	flex-wrap: wrap
 	align-items: center
 	gap: 6px
-	margin-top: auto
+	margin-top: 4px
 
 .member-link
 	font-size: 0.78rem
@@ -145,6 +139,20 @@
 .link-sep
 	font-size: 0.7rem
 	color: #DDD
+
+.eknetra-header
+	display: flex
+	align-items: center
+	gap: 16px
+	margin-bottom: 24px
+
+.eknetra-logo
+	height: 32px
+	width: auto
+	display: block
+	background: #1a1a1a
+	border-radius: 6px
+	padding: 4px 10px
 
 .scholars-grid
 	display: grid
