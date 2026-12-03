@@ -282,6 +282,27 @@ export const academyScholars = [
 	}
 ]
 
+export const eknetraTeam = [
+	{
+		name: 'Ranjan Kumar (Eklavya)',
+		role: 'Creative Media',
+		photo: '/images/team/RK.webp',
+		bio: 'Part of the Eknetra Productions creative media team at Bodha.'
+	},
+	{
+		name: 'Utkarsh Singh',
+		role: 'Creative Media',
+		photo: '/images/team/US.webp',
+		bio: 'Part of the Eknetra Productions creative media team at Bodha.'
+	},
+	{
+		name: 'Chirag Paswan',
+		role: 'Creative Media',
+		photo: '/images/team/CP.webp',
+		bio: 'Part of the Eknetra Productions creative media team at Bodha.'
+	}
+]
+
 export const wikiOpeners = [
 	{ label: 'Temples Repo', link: '/wiki/temples', description: 'A growing collection of 300+ Hindu temples, with information on deities and architecture. Ways to see special tirtha paths such as the Shakti Peeth, or the Char Dham, on a single map.'},
 	{ label: 'IKS Searcher', link: '/wiki/indian-knowledge-systems-and-education', description: 'A monthly track on publications and journals on IKS themes, searchable by title, with information on journal, author, and source links.'},

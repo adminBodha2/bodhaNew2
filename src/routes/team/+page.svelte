@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { teamMembers } from '$lib/utils/localsends';
+	import { teamMembers, eknetraTeam, academyScholars } from '$lib/utils/localsends';
 	import Container from '$lib/comps/wrapper.svelte';
 	import Head from '$lib/comps/headcomponent.svelte';
 	import Crumb from '$lib/comps/breadcrumb.svelte';
@@ -64,6 +64,45 @@
 			{/each}
 		</div>
 	</section>
+	<section class="wrapper-std growingline">
+		<p class="txt-2xl w600 ls001m">Eknetra Productions</p>
+		<p class="grey2 lh14" style="margin-top: 4px; margin-bottom: 24px;">Creative media team</p>
+		<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap16">
+			{#each eknetraTeam as member}
+				<div class="rgap16 box b-main std-pad">
+					<div class="member-image">
+						<img src={member.photo} alt={member.name} />
+					</div>
+					<div class="member-info">
+						<div class="member-head">
+							<p class="txt-xl w600">{member.name}</p>
+							<p class="txt-sm tt-u w500">{member.role}</p>
+						</div>
+					</div>
+				</div>
+			{/each}
+		</div>
+	</section>
+	<section class="wrapper-std growingline">
+		<p class="txt-2xl w600 ls001m">IKS Scholars</p>
+		<p class="grey2 lh14" style="margin-top: 4px; margin-bottom: 24px;">Indian Knowledge Systems researchers at Bodha</p>
+		<div class="scholars-grid">
+			{#each academyScholars as scholar}
+				<div class="rgap16 box b-main std-pad">
+					<div class="member-image">
+						<img src={scholar.photo} alt={scholar.name} />
+					</div>
+					<div class="member-info">
+						<div class="member-head">
+							<p class="txt-xl w600">{scholar.name}</p>
+							<p class="txt-sm tt-u w500">IKS Scholar</p>
+						</div>
+						<p class="grey2 lh14">{scholar.description}</p>
+					</div>
+				</div>
+			{/each}
+		</div>
+	</section>
 </Container>
 
 <style lang="sass">
@@ -106,5 +145,12 @@
 .link-sep
 	font-size: 0.7rem
 	color: #DDD
+
+.scholars-grid
+	display: grid
+	grid-template-columns: repeat(2, 1fr)
+	gap: 24px
+	@media (max-width: 768px)
+		grid-template-columns: 1fr
 
 </style>
