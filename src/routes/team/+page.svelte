@@ -140,20 +140,6 @@
 	font-size: 0.7rem
 	color: #DDD
 
-.eknetra-header
-	display: flex
-	align-items: center
-	gap: 16px
-	margin-bottom: 24px
-
-.eknetra-logo
-	height: 32px
-	width: auto
-	display: block
-	background: #1a1a1a
-	border-radius: 6px
-	padding: 4px 10px
-
 .scholars-grid
 	display: grid
 	grid-template-columns: repeat(2, 1fr)
