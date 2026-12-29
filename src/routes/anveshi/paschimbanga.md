@@ -16,6 +16,10 @@ templetext: true
 chaptertitle: 'Paschimbanga Chapter'
 ---
 
-Bengal is the meeting point of several currents — the terracotta sculptural tradition of the Malla rulers, the rural Vaishnava and Shakta traditions of Birbhum, and the colonial-era sacred geography of Kolkata. This chapter of Bodha Anveshi traverses all three.
+Pashchim Banga is one of the most interestingly diverse states in the world. If you start on its riverine coast, laden with rainforests inhabited by the majestic Bengal tiger, and move north, you can reach the snow-capped peaks of the Himalayas within a few hours. This natural diversity in Bengal is reflected in its cultural expression, most eloquently in its temples.
 
-Over five days, you will move from the wooded uplands of Bankura through the Damodar valley, into the heart of Birbhum, and finally into Kolkata — covering 22 temples that span a thousand years of Bengali religious and artistic expression.
+Bengal is the meeting point of several currents in architecture — the terracotta sculptural tradition of the Malla rulers, the pre-Mughal classical Hindu temples of the Pala and Sena eras, the Shakta traditions of Birbhum, and the temples associated with Hindutva and Hindu revival in Kolkata. This chapter of Bodha Anveshi traverses all four.
+
+Over five days, you will move from the wooded uplands of Bankura through the Damodar valley, into the heart of Birbhum, and finally into Kolkata — covering 22 temples that span a thousand years of Bengali dharmic, socio-cultural, artistic and aesthetic expression.
+
+Despite recent destruction and strife, Bengal represents one of the longest spans of continuous architectural and artistic heritage in India, from the classical Hindu era to the modern era of Hindu revival. Join this chapter to witness the ethereal beauty of one of the most critical states of India.
