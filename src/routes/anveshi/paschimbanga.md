@@ -11,7 +11,7 @@ temples: 22
 slug: bengal
 registerLink: https://forms.gle/1wCTnkfz1KE4G8yv5
 brochureLink: ''
-quote: "Bengal holds one of the most distinctive traditions of temple architecture in Bharatavarsha — the terracotta temples of the Malla kings, the river-valley shrines of the Damodar basin, and the great Shakta seats that define eastern India."
+quote: "Despite recent destruction and strife, Bengal represents one of the longest spans of continuous architectural and artistic heritage in India, from the classical Hindu era to the modern era of Hindu revival. Join this chapter to witness the ethereal beauty of one of the most critical states of India."
 templetext: true
 chaptertitle: 'Paschimbanga Chapter'
 ---
@@ -21,5 +21,3 @@ Pashchim Banga is one of the most interestingly diverse states in the world. If 
 Bengal is the meeting point of several currents in architecture — the terracotta sculptural tradition of the Malla rulers, the pre-Mughal classical Hindu temples of the Pala and Sena eras, the Shakta traditions of Birbhum, and the temples associated with Hindutva and Hindu revival in Kolkata. This chapter of Bodha Anveshi traverses all four.
 
 Over five days, you will move from the wooded uplands of Bankura through the Damodar valley, into the heart of Birbhum, and finally into Kolkata — covering 22 temples that span a thousand years of Bengali dharmic, socio-cultural, artistic and aesthetic expression.
-
-Despite recent destruction and strife, Bengal represents one of the longest spans of continuous architectural and artistic heritage in India, from the classical Hindu era to the modern era of Hindu revival. Join this chapter to witness the ethereal beauty of one of the most critical states of India.
