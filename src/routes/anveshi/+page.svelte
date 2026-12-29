@@ -402,8 +402,8 @@ swiper-slide > *
 		height: calc(50vh + 64px)
 
 .screener
-	background-image: url('/images/anveshi/landing-rasmancha.webp')
-	background-position: center 30%
+	background-image: url('/images/key-anveshi.webp')
+	background-position: center center
 	background-size: cover
 	width: 100%
 	height: 100%

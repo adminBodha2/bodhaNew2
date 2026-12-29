@@ -1,7 +1,7 @@
 ---
 title: Paschimbanga Chapter | Bodha Anveshi Sacred Geography Tour
 description: "Bodha Anveshi — Paschimbanga Chapter — takes you through 22 temples across the terracotta landscape of Bishnupur, the river valleys of the Damodar, and the sacred sites of Kolkata over five days."
-image: /images/anveshi/paschimbanga-hero.webp
+image: /images/anveshi/paschimbanga-rasmancha.webp
 id: 45
 isOpen: true
 dates: 26 - 31 Mar 2027
